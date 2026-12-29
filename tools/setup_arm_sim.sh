@@ -409,7 +409,7 @@ install_sapien() {
   whl="$(ls -t "${SAPIEN_SRC}"/dist/sapien-*.whl 2>/dev/null | head -1)" \
     || die "no wheel produced in ${SAPIEN_SRC}/dist"
   [ -n "$whl" ] || die "no wheel produced in ${SAPIEN_SRC}/dist"
-  ${PY} -m pip install --force-reinstall "$whl"
+  ${PY} -m pip install --force-reinstall --no-deps "$whl"
   ok "installed $(basename "$whl")"
 }
 
