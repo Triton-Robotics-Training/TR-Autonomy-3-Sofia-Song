@@ -15,7 +15,7 @@ setup(
     zip_safe=True,
     maintainer='sofiasong',
     maintainer_email='songsofia839@gmail.com',
-    description='TODO: Package description',
+    description='ROS 2 package for Triton Robotics Autonomy',
     license='TODO: License declaration',
     extras_require={
         'test': [
@@ -25,6 +25,7 @@ setup(
     entry_points={
         'console_scripts': [
             'tf_broadcaster = your_solution.tf_broadcaster:main',
+            'calc_error = calc_error.calc_error:main',
         ],
     },
 )
